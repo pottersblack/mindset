@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mindset - Secure Operations Portal</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/svg+xml" href="../public/logo.svg">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="logo-container">
+                <img src="../public/logo.svg" alt="Mindset Logo" class="logo">
+                <h1>Mindset</h1>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="#overview">Overview</a></li>
+                    <li><a href="#escalation">Escalation</a></li>
+                    <li><a href="#documentation">Docs</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section id="hero" class="hero">
+            <div class="container">
+                <h2>Secure Operations & Pattern Detection</h2>
+                <p>Advanced monitoring and escalation framework for critical operations</p>
+                <div class="status-indicator">
+                    <span class="status-light"></span>
+                    <span class="status-text">System Operational</span>
+                </div>
+            </div>
+        </section>
+
+        <section id="overview" class="overview">
+            <div class="container">
+                <h3>System Overview</h3>
+                <div class="feature-grid">
+                    <div class="feature-card">
+                        <h4>Pattern Detection</h4>
+                        <p>Real-time monitoring of trigger patterns and anomaly detection</p>
+                    </div>
+                    <div class="feature-card">
+                        <h4>Escalation Framework</h4>
+                        <p>Multi-tier response system with automated escalation paths</p>
+                    </div>
+                    <div class="feature-card">
+                        <h4>Secure Communications</h4>
+                        <p>End-to-end encrypted reporting and notification channels</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="escalation" class="escalation">
+            <div class="container">
+                <h3>Escalation Portal</h3>
+                <div class="escalation-form-container">
+                    <button id="escalation-btn" class="escalation-button">
+                        Initialize Escalation Form
+                    </button>
+                    <div id="escalation-form" class="escalation-form hidden">
+                        <!-- Form will be dynamically loaded by escalation_form.js -->
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="documentation" class="documentation">
+            <div class="container">
+                <h3>Documentation</h3>
+                <div class="doc-links">
+                    <a href="../docs/whisperline-tiein.md" class="doc-link">
+                        <h4>Whisperline Integration</h4>
+                        <p>Technical integration documentation and protocols</p>
+                    </a>
+                    <a href="../mindset.md" class="doc-link">
+                        <h4>Mission & Operations</h4>
+                        <p>Core mission, escalation paths, and contact information</p>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="contact">
+            <div class="container">
+                <h3>Contact & Support</h3>
+                <div class="contact-grid">
+                    <div class="contact-card">
+                        <h4>Tier 1 Operations</h4>
+                        <p>Standard inquiries and initial assessment</p>
+                        <code>tier1@mindset.local</code>
+                    </div>
+                    <div class="contact-card">
+                        <h4>Tier 2 Escalation</h4>
+                        <p>Medium priority incidents and coordination</p>
+                        <code>tier2@mindset.local</code>
+                    </div>
+                    <div class="contact-card">
+                        <h4>Tier 3 Critical</h4>
+                        <p>Critical incidents and emergency response</p>
+                        <code>tier3@mindset.local</code>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 Mindset Operations. Secure. Vigilant. Responsive.</p>
+        </div>
+    </footer>
+
+    <script src="../scripts/escalation_form.js"></script>
+</body>
+</html>
